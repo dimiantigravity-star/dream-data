@@ -7,3 +7,4 @@ Data packs for the Dream launcher's Online tab. Not hand-edited: built by `node 
 - `doodle-covers.json`: `{slug: base64 WebP 144x144}`.
 - `featured/`: full-size art used by the app's update reel.
 - `html/<slug>.html`: each game's own page (the HTML inside its Apps Script embed). The app runs it with the ads switched off and loads one only when that game is opened; the Apps Script page stays the fallback.
+- `offline/cookie-clicker.html`: Cookie Clicker (newest web build) as one offline page, built by `node scripts/build-cookieclicker.mjs <clone>` in the Dream project; the app downloads it into its offline games.
