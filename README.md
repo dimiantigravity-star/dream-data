@@ -8,7 +8,7 @@ Data packs for the Dream launcher's Online tab. Not hand-edited: built by `node 
 - `featured/`: full-size art used by the app's update reel.
 - `html/<slug>.html`: each game's own page (the HTML inside its Apps Script embed). The app runs it with the ads switched off and loads one only when that game is opened; the Apps Script page stays the fallback.
 - `offline/cookie-clicker.html`: Cookie Clicker (newest web build) as one offline page, built by `node scripts/build-cookieclicker.mjs <clone>` in the Dream project; the app downloads it into its offline games.
-- `offline/gpu-pack-sim-3d.html`: GeForce Pack Sim 3D (a GPU card pack simulator) as one offline page.
+- `offline/gpu-pack-sim-graficos.html`: GeForce Pack Sim 3D (a GPU card pack simulator) as one offline page.
 - `covers/<id>.webp`: the offline games' covers (their key art, 384×384), built by `node scripts/build-covers.mjs` in the Dream project from Poki, GameDistribution, CrazyGames, Coolmath, the App Store and Steam.
 - `themes/<set>/*.webp`: pictures of the app's themes (wallpapers, stickers, textures, sprites, logos), loaded only while their theme is on.
 - `avatars/*.webp`: the built-in avatars (200x200) shown to everyone without a picture of their own.
